@@ -33,7 +33,7 @@ A simple and powerful Point of Sale (POS) management system with invoice generat
 To get started, clone or download the repository:
 
 ```bash
-git clone https://github.com/fajarghifar/laravel-point-of-sale
+git clone https://github.com/hamzanaji1661/POS-Laravel/
 ```
 
 #### 2. Set Up the Project
@@ -41,7 +41,7 @@ git clone https://github.com/fajarghifar/laravel-point-of-sale
 Once you’ve cloned the repository, navigate to the project directory and install dependencies:
 
 ```bash
-cd laravel-point-of-sale
+cd POS-Laravel
 composer install
 ```
 
@@ -67,7 +67,7 @@ php artisan key:generate
 
 #### 4. Set Faker Locale (Optional)
 
-To set the Faker locale (for example, to Indonesian), add the following line at the end of your `.env` file:
+To set the Faker locale , add the following line at the end of your `.env` file:
 
 ```bash
 FAKER_LOCALE="id_ID"
@@ -77,7 +77,9 @@ FAKER_LOCALE="id_ID"
 
 Configure your database credentials in the `.env` file.
 
-#### 6. Seed the Database
+#### 6. Populate the Database (Two options)
+
+  -First Option : the easiest but it populate the database with random Data you can do so by following this steps 
 
 Run the following command to migrate and seed the database:
 
@@ -86,6 +88,14 @@ php artisan migrate:fresh --seed
 ```
 
 **Note**: If you encounter any errors, try rerunning the command.
+
+  -Second Option : By importing the file pos-db.sql into your database by following this steps 
+
+      If you’re using XAMPP or Laragon:
+    1- Open phpMyAdmin in your browser (usually http://localhost/phpmyadmin)
+    2- Select your database (same name as in .env if you didn't use the name 'pos_db' you should change the name of the database in the "pos_db.sql" file to the name you chose you shoulf find it in line 21 "-- Database: `pos_db`" )
+    3- Click Import
+    4- Choose your .sql file and click Go
 
 #### 7. Create Storage Link
 
@@ -107,7 +117,19 @@ php artisan serve
 
 Use the following credentials to log in:
 
+  As an admin use :
+
 - **Username**: `admin`
+- **Password**: `password`
+
+  As a Manager use :
+
+- **Username**: `admin`
+- **Password**: `password`
+
+  As a user use :
+
+- **Username**: `user`
 - **Password**: `password`
 
 ## 🚀 Configuration
@@ -141,6 +163,16 @@ Try logging in with:
 - **Username**: `admin`
 - **Password**: `password`
 
+  As a Manager use :
+
+- **Username**: `admin`
+- **Password**: `password`
+
+  As a user use :
+
+- **Username**: `user`
+- **Password**: `password`
+
 ## 💡 Contributing
 
 Have suggestions or want to contribute? Here’s how:
@@ -153,5 +185,3 @@ Have suggestions or want to contribute? Here’s how:
 This project is licensed under the [MIT License](LICENSE).
 
 ---
-
-> Connect with me on [GitHub](https://github.com/fajarghifar) &nbsp;&middot;&nbsp; [YouTube](https://www.youtube.com/@fajarghifar) &nbsp;&middot;&nbsp; [Instagram](https://instagram.com/fajarghifar) &nbsp;&middot;&nbsp; [LinkedIn](https://www.linkedin.com/in/fajarghifar/)
